@@ -1,0 +1,1 @@
+window.PHASES.push({ id: 21, name: 'Ricochet Chamber', total: 22, goal: 16, layout: 'corners', specials: { splitter: 4 }, walls: 'reflectors', tip: 'Splitter projectiles ricochet off the walls and angled reflectors.' });
