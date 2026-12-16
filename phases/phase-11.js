@@ -1,0 +1,1 @@
+window.PHASES.push({ id: 11, name: 'Introduction to Splitters', total: 14, goal: 10, layout: 'corners', specials: { splitter: 3 }, tip: 'Splitter nodes fire four bright projectiles in orthogonal directions.' });
