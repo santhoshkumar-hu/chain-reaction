@@ -1,0 +1,1 @@
+window.PHASES.push({ id: 14, name: 'Repulsor Shock', total: 17, goal: 12, layout: 'spread', speed: 46, specials: { repulsor: 3 }, tip: 'Repulsors push nearby nodes away. Use the displacement to bridge distant pockets.' });
