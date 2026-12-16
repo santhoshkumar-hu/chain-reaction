@@ -1,0 +1,1 @@
+window.PHASES.push({ id: 24, name: 'Twin Orbits & Dampeners', total: 22, goal: 17, layout: 'twin', motion: 'twin', dampenerCount: 4, tip: 'Counter-rotating rings pass the dampeners. Wait until the rings separate.' });
