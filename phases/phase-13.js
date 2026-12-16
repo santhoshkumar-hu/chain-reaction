@@ -1,0 +1,1 @@
+window.PHASES.push({ id: 13, name: 'Gravity Wells', total: 18, goal: 13, layout: 'spread', speed: 34, specials: { attractor: 2 }, tip: 'An Attractor pulls nearby drifting nodes inward before its blast.' });
