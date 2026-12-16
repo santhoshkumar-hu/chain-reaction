@@ -1,1 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b16">
+  <title>Chain Reaction — Thirty Rounds</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Chain Reaction home">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>CHAIN REACTION</span>
+      </a>
+      <div class="top-actions">
+        <label class="level-picker">
+          <span class="sr-only">Choose phase</span>
+          <select id="phase-select" aria-label="Choose phase"></select>
+        </label>
+        <button id="sound-toggle" class="icon-button" type="button" aria-label="Toggle sound" title="Toggle sound">♫</button>
+      </div>
+    </header>
 
+    <section class="intro">
+      <p class="eyebrow">30 PHASES · ONE SPARK</p>
+      <h1>Make it <span>ripple.</span></h1>
+      <p class="subtitle">Place one spark. Start a chain. Catch enough nodes to clear each phase.</p>
+    </section>
+
+    <section class="game-shell" aria-label="Chain Reaction game">
+      <div class="game-toolbar">
+        <div class="phase-heading">
+          <p class="eyebrow" id="phase-number">PHASE 01 / 30</p>
+          <h2 id="phase-title">First Spark</h2>
+        </div>
+        <div class="scoreboard">
+          <div class="score">
+            <span class="score-label">CAUGHT</span>
+            <strong id="caught-count">0 <small>/ 8</small></strong>
+          </div>
+          <div class="score goal-score">
+            <span class="score-label">TO CLEAR</span>
+            <strong id="goal-count">4</strong>
+          </div>
+        </div>
+      </div>
+      <div class="canvas-wrap">
+        <canvas id="game" width="1000" height="600" aria-label="Game field. Click or tap to place your spark." role="img"></canvas>
+        <div class="canvas-hint" id="canvas-hint">CLICK OR TAP TO PLACE YOUR SPARK</div>
+        <div class="result-overlay" id="result-overlay" aria-live="polite" hidden>
+          <div class="result-card">
+            <span class="result-icon" id="result-icon">✦</span>
+            <p class="eyebrow" id="result-kicker">PHASE CLEARED</p>
+            <h3 id="result-title">Beautiful chain.</h3>
+            <p id="result-message">You caught enough nodes.</p>
+            <button id="result-button" class="primary-button" type="button">NEXT PHASE <span aria-hidden="true">→</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="game-footer">
+        <p id="phase-tip">Wait for the right moment, then click anywhere to spark a chain.</p>
+        <div class="footer-actions">
+          <button id="restart-button" class="secondary-button" type="button"><span aria-hidden="true">↻</span> RETRY</button>
+          <button id="next-button" class="secondary-button" type="button">NEXT <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="phase-progress" aria-label="Phase progress">
+      <div class="progress-label"><span>YOUR RUN</span><span id="progress-text">0 / 30 CLEARED</span></div>
+      <div class="progress-track"><div id="progress-fill"></div></div>
+      <div class="phase-dots" id="phase-dots" aria-label="Phase selection"></div>
+    </section>
+
+    <footer class="page-footer"><span>Thirty small sparks. One big reaction.</span><span>CHAIN REACTION <b>·</b> 2026</span></footer>
+  </main>
+  <script>window.PHASES = [];</script>
+  <script src="phases/phase-01.js"></script>
+  <script src="phases/phase-02.js"></script>
+  <script src="phases/phase-03.js"></script>
+  <script src="phases/phase-04.js"></script>
+  <script src="phases/phase-05.js"></script>
+  <script src="phases/phase-06.js"></script>
+  <script src="phases/phase-07.js"></script>
+  <script src="phases/phase-08.js"></script>
+  <script src="phases/phase-09.js"></script>
+  <script src="phases/phase-10.js"></script>
+  <script src="phases/phase-11.js"></script>
+  <script src="phases/phase-12.js"></script>
+  <script src="phases/phase-13.js"></script>
+  <script src="phases/phase-14.js"></script>
+  <script src="phases/phase-15.js"></script>
+  <script src="phases/phase-16.js"></script>
+  <script src="phases/phase-17.js"></script>
+  <script src="phases/phase-18.js"></script>
+  <script src="phases/phase-19.js"></script>
+  <script src="phases/phase-20.js"></script>
+  <script src="phases/phase-21.js"></script>
+  <script src="phases/phase-22.js"></script>
+  <script src="phases/phase-23.js"></script>
+  <script src="phases/phase-24.js"></script>
+  <script src="phases/phase-25.js"></script>
+  <script src="phases/phase-26.js"></script>
+  <script src="phases/phase-27.js"></script>
+  <script src="phases/phase-28.js"></script>
+  <script src="phases/phase-29.js"></script>
+  <script src="phases/phase-30.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
