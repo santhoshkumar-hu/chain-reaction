@@ -1,0 +1,1 @@
+window.PHASES.push({ id: 19, name: 'Chain Multiplier', total: 20, goal: 15, layout: 'dense', specials: { mega: 3, dampener: 4 }, tip: 'Mega-Nodes double their blast radius. Bypass the dampeners around them.' });
