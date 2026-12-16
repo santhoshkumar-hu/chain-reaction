@@ -1,0 +1,1 @@
+window.PHASES.push({ id: 30, name: 'Grand Convergence', total: 30, goal: 26, layout: 'grand', motion: 'twin', portals: true, armoredCount: 4, specials: { splitter: 3 }, voidCount: 2, tip: 'The final convergence combines armored orbits, splitters, portals and Void Nodes.' });
