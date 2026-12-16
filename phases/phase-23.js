@@ -1,0 +1,1 @@
+window.PHASES.push({ id: 23, name: 'Domino Relay', total: 22, goal: 18, layout: 'line', specials: { splitter: 3 }, armoredCount: 3, tip: 'A fragile line of paired armored nodes relies on every overlap in the relay.' });
