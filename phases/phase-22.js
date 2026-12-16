@@ -1,0 +1,1 @@
+window.PHASES.push({ id: 22, name: 'Phase-Shift Nodes', total: 20, goal: 15, layout: 'spread', speed: 30, phaseShift: true, tip: 'Nodes alternate SOLID and GHOST every 1.5 seconds. Spark only while solid.' });
