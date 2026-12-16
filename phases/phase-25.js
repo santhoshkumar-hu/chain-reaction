@@ -1,0 +1,1 @@
+window.PHASES.push({ id: 25, name: 'Gravity Slingshot', total: 24, goal: 18, layout: 'spread', speed: 30, specials: { splitter: 4, attractor: 2 }, walls: 'central', tip: 'Fire a splitter toward the Gravity Well to curve its shots around the wall.' });
