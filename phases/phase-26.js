@@ -1,0 +1,1 @@
+window.PHASES.push({ id: 26, name: 'Shrinking Arena', total: 25, goal: 20, layout: 'spread', speed: 34, shrink: true, tip: 'The arena contracts after your first spark and compresses the drifting field.' });
