@@ -1,0 +1,1 @@
+window.PHASES.push({ id: 18, name: 'Portal Pairs', total: 20, goal: 15, layout: 'spread', speed: 38, portals: true, tip: 'Linked portals move drifting nodes and active projectiles across the field.' });
