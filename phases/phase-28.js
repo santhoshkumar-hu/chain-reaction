@@ -1,0 +1,1 @@
+window.PHASES.push({ id: 28, name: 'Portal Pinball', total: 26, goal: 21, layout: 'quadrants', portalPairs: 3, specials: { splitter: 2, repulsor: 3 }, tip: 'Bounce one chain through four isolated quadrants with portals and repulsors.' });
