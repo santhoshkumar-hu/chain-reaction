@@ -1,0 +1,1 @@
+window.PHASES.push({ id: 20, name: 'Rotating Cross', total: 22, goal: 16, layout: 'cross', walls: 'cross', rotatingCross: true, tip: 'A rotating four-arm barrier carries nodes around its tips. Find the opening.' });
