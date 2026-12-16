@@ -1,0 +1,1 @@
+window.PHASES.push({ id: 12, name: 'Blocker Walls', total: 16, goal: 12, layout: 'rooms', specials: { splitter: 4 }, walls: 'rooms', tip: 'Walls divide the field. Use the gaps and splitter shots to reach each room.' });
